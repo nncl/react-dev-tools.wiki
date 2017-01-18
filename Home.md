@@ -2,6 +2,11 @@ Welcome to the react-dev-tools wiki!
 
 Please, follow [this link](https://facebook.github.io/react/blog/2014/01/02/react-chrome-developer-tools.html) for more information.
 
+## Installing
+
+- Enable Incognito mode and Access to URL files as well on Chrome settings
+- Then access a react website, open inspect and enjoy it into React tab 👍 
+
 ## Tips
 
 - More you think about components, better 👍 
