@@ -14,3 +14,5 @@ Please, follow [this link](https://facebook.github.io/react/blog/2014/01/02/reac
 - Before connect the data, just add static information - make it look just as pretty as you want to it be
 - Picture the data coming from the top down, go to component to component to component, you know?! Design your app like this, as react way
 - Get the UI of your component done, not the hole app like static state, break it into more components with static data, and then...
+
+## Important notes about React
