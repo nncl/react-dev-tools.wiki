@@ -18,3 +18,27 @@ Please, follow [this link](https://facebook.github.io/react/blog/2014/01/02/reac
 ## Important notes about React
 
 Such as architeture, Autobinding & `this`...
+
+### Auto Binding
+
+React makes `this` on its own component, thats why you should not care about it when add this property into your code.
+
+### Separation of Concerns
+
+- Composability (ão)
+
+When creating components you are automatically separating concerns, which is awesome. So build different concerns into different components.
+
+### Virtual DOM
+
+React is fat because it never talks directly with the real DOM. But you can still use DOM API as well to talk w/ DOM.
+
+### WHAT SHOULD NOT GO IN STATE
+
+- Computed data
+- React components: build them in `render()` 
+- Duplicated data from props: let's say you have to save the initial value of props, than you can save it into a state.
+
+### Notes
+
+- NEVER update `this.state` directly
