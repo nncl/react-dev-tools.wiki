@@ -1,6 +1,4 @@
-# Personal Project
-
-Must include:
+## Must include:
 
 - CRUD
  - Upload
