@@ -39,6 +39,10 @@ React is fat because it never talks directly with the real DOM. But you can stil
 - React components: build them in `render()` 
 - Duplicated data from props: let's say you have to save the initial value of props, than you can save it into a state.
 
+### Events & Supported Events
+
+[Click here bro](https://facebook.github.io/react/docs/events.html)
+
 ### Notes
 
 - NEVER update `this.state` directly
