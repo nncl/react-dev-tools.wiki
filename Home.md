@@ -43,6 +43,10 @@ React is fat because it never talks directly with the real DOM. But you can stil
 
 [Click here bro](https://facebook.github.io/react/docs/events.html)
 
+#### SyntheticEvent
+
+If you need to work with real DOM, use this event, although I've never needed it 👍 
+
 ### Notes
 
 - NEVER update `this.state` directly
